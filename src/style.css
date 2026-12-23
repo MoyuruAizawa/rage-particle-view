@@ -1,0 +1,32 @@
+:root { font-family: system-ui, sans-serif; color: #e9eeec; background: #101517; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100dvh; display: grid; grid-template-rows: auto 1fr; }
+header { display: flex; align-items: center; justify-content: space-between; padding: 14px 22px; border-bottom: 1px solid #303a3d; }
+h1 { margin: 0; font-size: 19px; font-weight: 650; letter-spacing: -.025em; }
+.open, button { color: #e9eeec; font: inherit; font-size: 13px; padding: 8px 12px; border-radius: 5px; border: 1px solid #465255; background: #242e31; cursor: pointer; }
+.open { background: #b8edce; color: #12271d; font-weight: 650; }
+button:disabled { cursor: default; opacity: .45; }
+button:not(:disabled):hover { background: #344144; }
+#file { position: absolute; width: 1px; height: 1px; opacity: 0; }
+header:focus-within .open { outline: 2px solid #fff; outline-offset: 3px; }
+main { display: grid; grid-template-columns: minmax(170px, min(28vw, 330px)) 1fr; min-height: 0; }
+aside { min-width: 0; border-right: 1px solid #303a3d; padding: 18px 14px; background: #161d20; }
+#filename { color: #aabbb9; font-size: 13px; margin: 0 0 24px; overflow-wrap: anywhere; }
+aside label { display: block; margin-bottom: 8px; font-size: 13px; font-weight: 650; }
+select { width: 100%; background: #101517; border: 1px solid #303a3d; border-radius: 5px; padding: 5px; }
+option { padding: 6px 4px; }
+details { margin-top: 16px; font-size: 12px; color: #eac689; overflow-wrap: anywhere; }
+details ul { padding-left: 19px; }
+section { min-width: 0; display: grid; grid-template-rows: minmax(350px, 1fr) auto; }
+#viewport { position: relative; min-width: 0; }
+canvas { display: block; width: 100%; height: 100%; position: absolute; touch-action: none; }
+#empty { position: absolute; top: 14px; left: 18px; margin: 0; padding: 8px 12px; background: #101517; border-radius: 5px; pointer-events: none; font-size: 13px; }
+footer { padding: 12px 16px; border-top: 1px solid #303a3d; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; }
+#status { color: #aabbb9; font-size: 13px; margin: 0; }
+@media (max-width: 650px) {
+  main { grid-template-columns: 1fr; grid-template-rows: auto minmax(470px, 1fr); }
+  aside { border-right: 0; border-bottom: 1px solid #303a3d; }
+  #filename { margin-bottom: 8px; }
+  select { height: 95px; }
+}

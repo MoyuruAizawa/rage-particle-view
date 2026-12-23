@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rage Particle Viewer</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header><h1>Rage Particle Viewer</h1><label class="open" for="file">Open YPT</label>
+    <input id="file" type="file" accept=".ypt"></header>
+  <main>
+    <aside aria-label="Effect library">
+      <p id="filename">No file open</p>
+      <label for="effects">Effects</label>
+      <select id="effects" size="12" aria-label="Effects" disabled></select>
+      <details id="missing" hidden><summary></summary><ul></ul></details>
+    </aside>
+    <section aria-label="Preview">
+      <div id="viewport">
+        <canvas aria-label="3D particle preview"></canvas>
+        <p id="empty">Open a YPT file to preview its effects.</p>
+      </div>
+      <footer>
+        <div class="controls">
+          <button id="play" disabled>Play</button><button id="restart" disabled>Restart</button>
+          <button id="camera">Reset camera</button>
+        </div>
+        <p id="status" role="status"></p>
+      </footer>
+    </section>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
