@@ -2,6 +2,8 @@
 
 Preview local GTA V Legacy and Enhanced YPT files in a browser. RageKit WASM decodes the dictionaries and simulates the effects. Three.js draws sprites, model particles, and approximate trail ribbons.
 
+https://github.com/user-attachments/assets/1ace7052-1e36-4400-9f66-db4ec4c00b9f
+
 ## Getting started
 
 Install Node.js 22 or newer and npm. From the repository root, run:
